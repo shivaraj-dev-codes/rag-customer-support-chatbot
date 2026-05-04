@@ -1,0 +1,32 @@
+[
+  {
+    "id": "setup",
+    "status": "completed",
+    "content": "Setup Streamlit app structure and dependencies (LangChain, Pinecone, OpenAI/Anthropic, psycopg2)"
+  },
+  {
+    "content": "Implement document upload and chunking (PDF, txt)",
+    "id": "ingestion",
+    "status": "completed"
+  },
+  {
+    "content": "Configure Vector Database (Pinecone) for embeddings",
+    "id": "vector-db",
+    "status": "completed"
+  },
+  {
+    "content": "Implement Database schema (Neon Postgres) for chat history",
+    "id": "relational-db",
+    "status": "completed"
+  },
+  {
+    "content": "Build RAG Pipeline (Query -> Embedding -> Pinecone -> LLM)",
+    "id": "rag-pipeline",
+    "status": "completed"
+  },
+  {
+    "content": "Develop Streamlit Chat Interface with message history",
+    "id": "ui",
+    "status": "completed"
+  }
+]
